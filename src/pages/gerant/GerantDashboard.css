@@ -1,0 +1,150 @@
+/* src/pages/gerant/GerantDashboard.css */
+
+.gerant-dashboard .nav-item.active {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+.gerant-avatar {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+.gerant-gradient {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
+}
+
+.stat-icon.warning {
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--warning);
+}
+
+/* Stats 4 columns */
+.stats-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 1024px) {
+  .stats-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Overview Grid */
+.overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .overview-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mini Table */
+.mini-table {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mini-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: var(--light);
+  border-radius: var(--radius);
+}
+
+.mini-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.mini-info strong {
+  font-size: 14px;
+}
+
+.mini-info span {
+  font-size: 12px;
+  color: var(--gray);
+}
+
+.mini-avatar.kine {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+/* Chart Placeholder */
+.chart-placeholder {
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--light);
+  border-radius: var(--radius);
+  color: var(--gray);
+}
+
+.chart-placeholder svg {
+  margin-bottom: 12px;
+  opacity: 0.5;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-action {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-action.success {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--success);
+}
+
+.btn-action.success:hover {
+  background: var(--success);
+  color: var(--white);
+}
+
+.btn-action.danger {
+  background: rgba(244, 63, 94, 0.1);
+  color: var(--accent);
+}
+
+.btn-action.danger:hover {
+  background: var(--accent);
+  color: var(--white);
+}
+
+/* Facture Form */
+.facture-form {
+  max-width: 500px;
+}
+
+.facture-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .facture-form .form-row {
+    grid-template-columns: 1fr;
+  }
+}
